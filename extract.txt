@@ -1,0 +1,5 @@
+Automated extraction agent instructions:
+1. Access GA6 and open the chart.
+2. Parse the interactive chart elements to extract the assignment ID and date-to-revenue mapping.
+3. Save the result as a JSON object with 'assignment' and 'values' keys into report.json.
+4. Ensure all dates map to whole-dollar integers.
